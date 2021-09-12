@@ -25,14 +25,27 @@ In case, the user already has an account, he can navigate to the login page.
 
 ***
 
-5) View of the history page which displays all previously saved lists. It contains brief information about the list such as list name, date, and status. If the user wants to see more details, the "right arrow" can be clicked to show detailed info.
+5) View of the particular list with detailed information about it. It shows the list name, date, and all products that this list contains. In order to come back to the history page, there is an arrow button.
+
+[[images/Screenshot (828).png]]
+
+***
+
+6) View of the statistics page that shows top items && categories and also monthly chart (for last 6 months). 
 
 [[images/Screenshot (823).png]]
 
 ***
 
-6) View of the particular list with detailed information about it. It shows the list name, date, and all products that this list contains. In order to come back to the history page, there is an arrow button.
+7) View of the add new item section which is displayed on the right side of the main page. It contains 4 fields - product name, category, image, and note. Three of them are required fields, while "note" is optional. Users can choose a category from the list of provided options or enter a new one.
+If the user does not want to add a new item, there is a "cancel" button, otherwise, the "Add" button should be clicked and a new product will be added to the database and will be shown on the items list.
 
-[[images/Screenshot (828).png]]
+[[images/Screenshot (824).png]]
+
+***
+
+8) View of the product details section. It shows the product image, name, category this product belongs to, and note if it exists. The user has the option to delete this item and add it to the current shopping list.
+
+[[images/Screenshot (825).png]]
 
 ***
